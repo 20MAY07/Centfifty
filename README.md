@@ -1,2 +1,0 @@
-# Centfifty
-Billing Software
